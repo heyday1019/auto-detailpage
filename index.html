@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="한국 이커머스 셀러를 위한 AI 기반 상세페이지 및 썸네일 자동 생성 도구. 상품 정보와 레퍼런스 이미지를 입력하면 판매 논리에 맞춘 9:16 통이미지와 1:1 썸네일을 생성합니다." />
+    <meta name="theme-color" content="#0284c7" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AI Pink + Sugar's AI 상세페이지 및 썸네일 빌더" />
+    <meta property="og:description" content="AI로 한국 이커머스 상세페이지와 썸네일을 1분 만에 만듭니다." />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230284c7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z'/%3E%3C/svg%3E" />
+    <title>AI Pink + Sugar's AI 상세페이지 및 썸네일 빌더</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Pretendard', 'Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              ink: '#182032',
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
